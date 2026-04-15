@@ -46,10 +46,9 @@ pmxcfs.8:
 -include /usr/share/pve-doc-generator/pve-doc-generator.mk
 
 .PHONY: install
-install: pmxcfs create_pmxcfs_db pmxcfs.8
+install: pmxcfs create_pmxcfs_db 
 	install -D -m 0755 pmxcfs $(DESTDIR)/usr/bin/pmxcfs
 	install -D -m 0755 create_pmxcfs_db $(DESTDIR)/usr/bin/create_pmxcfs_db
-	install -D pmxcfs.8 $(DESTDIR)/usr/share/man/man8/pmxcfs.8
 
 .PHONY: tidy format
 tidy: format
